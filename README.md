@@ -1,28 +1,27 @@
-# Hi, I'm Bernardo 👋
+
+## Hi, I'm Bernardo 👋
+<img align="right" src="https://media2.giphy.com/media/ao9DUiTKH60XS/giphy.gif" width="40%"/>
 
 **Desenvolvedor de Jogos** independente e **Estudante de Informática** no **Instituto Federal de São Paulo (IFSP)**, com foco em **machine learning**, **análise de dados** e **sistemas operacionais Linux**.
 
 Desenvolvo projetos próprios como forma de aplicar na prática o que aprendo por conta, buscando consolidar uma base técnica sólida, além de me especializar em ferramentas específicas.
 
-<div align="center">
-<img src="https://media2.giphy.com/media/ao9DUiTKH60XS/giphy.gif" width="35%"/>
-</div>
 
-## Foco atual
+### Foco atual
 
 - **Desenvolvimento de jogos**
 - **Machine Learning** e **Data Analysis**
 - **Sistemas Operacionais Linux**
 
-## Stack
+### Stack
 
 Ferramentas em que tenho maior domínio hoje. Sigo construindo uma base técnica, portanto essa lista cresce a cada novo projeto.
 
-<div align="center">
+<div>
 <img src="https://skillicons.dev/icons?i=python,js,c,linux,godot"/>
 </div>
 
-## Contato
+### Contato
 
 <div align="left">
   
