@@ -9,9 +9,10 @@ Desenvolvo projetos próprios como forma de aplicar na prática o que aprendo po
 
 ### Foco atual
 
-- **Desenvolvimento de jogos**
+- **Desenvolvimento de Jogos**
+- **Desenvolvimento Web e Mobile**
 - **Machine Learning** e **Data Analysis**
-- **Sistemas Operacionais Linux**
+- **Sistemas Operacionais**
 
 ### Stack
 
