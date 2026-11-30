@@ -1,5 +1,5 @@
 
-## Hi, I'm Bernardo 👋
+## Hi, I'm 222 👋
 <img align="right" src="https://media2.giphy.com/media/ao9DUiTKH60XS/giphy.gif" width="40%"/>
 
 **Desenvolvedor de Jogos** independente e **Estudante de Informática** no **Instituto Federal de São Paulo (IFSP)**, com foco em **machine learning**, **análise de dados** e **sistemas operacionais Linux**.
